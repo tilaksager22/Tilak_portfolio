@@ -1,0 +1,30 @@
+
+.g2:hover{
+    cursor: pointer;
+    color:rgb(255, 133, 52);
+ }
+.links {
+  display: flex;
+  align-items: center;
+ 
+  gap: 30px;
+}
+
+.navbar {
+  display: flex;
+  flex-direction: vertical;
+  align-items: center;
+  justify-content: space-between;
+  margin: 0 auto;
+  padding: 20px 0;
+}
+.container {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+.logoText{
+  font-size: 30px;
+  font-weight: bold;
+  
+}   
