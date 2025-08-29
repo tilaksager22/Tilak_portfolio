@@ -1,4 +1,4 @@
-import Navbar from "@/Components/Navbar/Navbar";
+import Navbar from "@/components/Navbar/Navbar";
 import "./globals.css";
 import '@fontsource/libre-baskerville';
 import Footer from "@/Components/footer/Footer";
