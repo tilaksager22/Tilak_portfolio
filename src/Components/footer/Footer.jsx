@@ -5,7 +5,7 @@ const Footer = () => {
   return (
 
     <div>    
-      <div className={Styles.desc}> @2025 Tilak Sagarvanshi </div>
+      <div className={Styles.desc}> Copyright &copy; 2025 Tilak Sagarvanshi</div>
     </div>
   )
 }
